@@ -1,0 +1,5 @@
+# Direct dependencies for the standalone Python 3.12 event publisher.
+# Regenerate requirements.txt in an empty environment and test/audit the result.
+kubernetes==37.0.3
+nats-py==2.17.0
+urllib3==2.8.0
